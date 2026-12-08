@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lunamix</title>
+<meta name="description" content="Lunamix - Eaglercraft launcher, game relay and crew pages, hosted from my own server.">
+<style>
+  :root { --bg:#070b12; --panel:#0e1622; --line:#1d2b3d; --ink:#e8f1ff; --dim:#8fa5bd; --cyan:#39d0d8; --green:#4ee38a; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:radial-gradient(1200px 600px at 50% -10%, #10293a 0%, var(--bg) 60%); color:var(--ink); font:16px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .wrap { max-width:880px; margin:0 auto; padding:64px 22px 80px; }
+  .tag { display:inline-block; font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--cyan); border:1px solid var(--line); border-radius:999px; padding:6px 12px; }
+  h1 { font-size:clamp(40px,9vw,72px); line-height:1.02; margin:22px 0 10px; letter-spacing:-.02em; }
+  h1 span { color:var(--cyan); }
+  p.lead { color:var(--dim); font-size:18px; max-width:56ch; margin:0 0 34px; }
+  .grid { display:grid; gap:14px; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); }
+  a.card { display:block; text-decoration:none; color:inherit; background:linear-gradient(180deg,#111d2b,#0c141f); border:1px solid var(--line); border-radius:14px; padding:20px 20px 22px; transition:transform .15s ease, border-color .15s ease; }
+  a.card:hover { transform:translateY(-2px); border-color:#2c4a66; }
+  a.card h2 { font-size:17px; margin:0 0 6px; }
+  a.card p { margin:0; color:var(--dim); font-size:14px; }
+  .dot { width:8px; height:8px; border-radius:50%; background:var(--green); display:inline-block; margin-right:8px; box-shadow:0 0 12px var(--green); }
+  footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--dim); font-size:13px; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+  code { color:var(--cyan); }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <span class="tag"><span class="dot"></span>Running from my own server</span>
+  <h1>Lunamix<span>.</span></h1>
+  <p class="lead">Eaglercraft in the browser, a Wisp relay for the crew, and a small dashboard that lives inside my Minecraft server. No ads, no accounts, just the things I build with my friends.</p>
+
+  <div class="grid">
+    <a class="card" href="https://skiingbeast2025.github.io/lunamix-eaglercraft/">
+      <h2>Eaglercraft launcher</h2>
+      <p>Clients, hack clients, retro builds and a downloads page, all in one launcher.</p>
+    </a>
+    <a class="card" href="https://github.com/AstroBunnyStar/lunamix-eaglercraft">
+      <h2>Launcher source</h2>
+      <p>My copy of the launcher, served from my own GitHub account.</p>
+    </a>
+    <a class="card" href="https://github.com/AstroBunnyStar/eaglercraft-wispcraft">
+      <h2>Relay tooling</h2>
+      <p>A Wisp client build and the relay work that gives the launcher secure WebSocket access.</p>
+    </a>
+    <a class="card" href="https://github.com/AstroBunnyStar">
+      <h2>Everything else</h2>
+      <p>Other projects, including a Linux desktop that runs in the browser.</p>
+    </a>
+  </div>
+
+  <footer>
+    <span>lunamix.is-a.dev</span>
+    <span>Built by Lunamix</span>
+  </footer>
+</main>
+</body>
+</html>
